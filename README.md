@@ -5,8 +5,9 @@
 </p>
 
 <p align="center">
-<a href="https://linkedin.com/in/behdad-mor"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://behdad.studio"><img src="https://img.shields.io/badge/behdad.studio-B91C1C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="behdad.studio" /></a>
+<strong>Behdad Morsalpoor (Mobo)</strong> — Product Design Lead (12+ yrs, fintech &amp; crypto at 11M+ scale).<br/>
+HCI &amp; Cognitive Science background. Building AI-assisted design workflows &amp; production UI.<br/>
+<a href="https://behdad.studio">behdad.studio</a> · <a href="https://www.linkedin.com/in/behdad-mor">LinkedIn</a> · <a href="https://github.com/mobo-kun/reporch">Featured: reporch</a>
 </p>
 
 ## <img src="assets/op/straw-hat.webp" width="28" alt="" /> Who's the captain
@@ -37,7 +38,7 @@
 <td width="50%" align="center" valign="top">
 <img src="assets/op/luffy-shiny.webp" width="64" alt="Luffy" /><br/>
 <b>The Captain · AI-first</b><br/>
-<sub>I design with AI every day and ship real code, not just mockups.</sub>
+<sub>I design with AI every day and ship working UI in code.</sub>
 </td>
 <td width="50%" align="center" valign="top">
 <img src="assets/op/robin-peace.webp" width="64" alt="Robin" /><br/>
@@ -126,7 +127,7 @@ An agent skill for Claude Code and Codex that turns raw user research into an **
 </p>
 
 <p align="center">Need a designer who researches, draws the flows <b>and</b> opens the terminal?<br/>
-<a href="https://linkedin.com/in/behdad-mor"><b>Raise your arm on LinkedIn →</b></a> &nbsp;·&nbsp; <a href="https://behdad.studio">behdad.studio</a></p>
+<a href="https://www.linkedin.com/in/behdad-mor"><b>Raise your arm on LinkedIn →</b></a> &nbsp;·&nbsp; <a href="https://behdad.studio">behdad.studio</a></p>
 
 <p align="center"><img src="assets/op/jolly-roger.webp" width="64" alt="Straw Hat Jolly Roger" /></p>
 
