@@ -1,75 +1,540 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-label="Treasure map of results: login success rose from 48% to 58% after 3 research cycles; 138K sign-ups in 24 hours with 80% of trades going through at peak load; 4 micro-interactions coded and shipped by me with Claude Code in 2 weeks; plus 25% Direct Debit adoption for 18K vendors at Cafe Bazaar; bounce rate cut from 50% to 30% by reworking the information architecture.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Treasure map of verified milestones: 45→65% Web KYC activation (+12K/mo · 5m→1:46); 4.4× buy conversions (PostHog A/B · #1.1 SEO); 138K sign-ups in 24h (80% trades at peak); 10K+ Copy Trading MVP (500 verified traders); 4 UI vibe-coded in prod (Claude Code · 2 wks); next: yours?">
   <defs>
-    <radialGradient id="p" cx="50%" cy="50%" r="75%">
-      <stop offset="0" stop-color="#F7EDE2"/><stop offset="0.8" stop-color="#EEDDCB"/><stop offset="1" stop-color="#DCC2AA"/>
+    <!-- Opaque warm nautical parchment card -->
+    <radialGradient id="parchment" cx="50%" cy="46%" r="72%">
+      <stop offset="0%" stop-color="#FBF5E8"/>
+      <stop offset="68%" stop-color="#F4E8D1"/>
+      <stop offset="100%" stop-color="#E4CEA9"/>
     </radialGradient>
+
+    <!-- Subtle sea glow & coastal water gradients -->
+    <radialGradient id="sea-glow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#89BFE4" stop-opacity="0.78"/>
+      <stop offset="72%" stop-color="#9FC9E8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#9FC9E8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sand-sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5DFB0"/>
+      <stop offset="65%" stop-color="#E9C98A"/>
+      <stop offset="100%" stop-color="#D3AC68"/>
+    </linearGradient>
+    <linearGradient id="sand-cliff" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EBD095"/>
+      <stop offset="100%" stop-color="#C89F5C"/>
+    </linearGradient>
+    <linearGradient id="volcano-shade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A68773"/>
+      <stop offset="55%" stop-color="#7E6151"/>
+      <stop offset="100%" stop-color="#5B4236"/>
+    </linearGradient>
+    <radialGradient id="beacon-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF3B0" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#F6C85F" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F6C85F" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="island-shadow" x="-15%" y="-15%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#4A2D29" flood-opacity="0.22"/>
+    </filter>
+    <clipPath id="map-inner">
+      <rect x="21" y="21" width="1158" height="358" rx="7"/>
+    </clipPath>
   </defs>
-  <rect width="1200" height="370" rx="18" fill="url(#p)"/>
-  <rect x="12" y="12" width="1176" height="346" rx="12" fill="none" stroke="#4A2D29" stroke-width="2" stroke-dasharray="2 6" opacity="0.5"/>
 
-  <!-- the route -->
-  <path d="M36 230 C60 210 50 200 66 200 M194 200 C240 200 240 240 286 240 M414 240 C460 240 460 200 506 200 M634 200 C680 200 680 240 726 240 M854 240 C900 240 900 200 946 200 M1074 200 C1100 200 1110 230 1112 250"
-        fill="none" stroke="#4A2D29" stroke-width="3" stroke-dasharray="10 9" stroke-linecap="round" opacity="0.7">
-    <animate attributeName="stroke-dashoffset" from="0" to="-38" dur="2.5s" repeatCount="indefinite"/>
-  </path>
+  <!-- Base opaque parchment card (light & dark mode safe) -->
+  <rect x="1" y="1" width="1198" height="398" rx="16" fill="url(#parchment)" stroke="#C6AB84" stroke-width="1.5"/>
 
-  <g font-family="Georgia, 'Times New Roman', serif">
-  <g>
-    <ellipse cx="130" cy="206" rx="76" ry="20" fill="#9FC9E8" opacity="0.6"/>
-    <ellipse cx="130" cy="200" rx="64" ry="17" fill="#E9C98A" stroke="#4A2D29" stroke-width="2"/>
-    <path d="M100 194 q30 -20 60 0 z" fill="#7CB342" stroke="#4A2D29" stroke-width="2"/>
-    <path d="M148 190 q2 -16 -4 -28 M144 162 q-14 -2 -22 7 M144 162 q13 -7 24 0 M144 162 q-2 -10 -12 -12" fill="none" stroke="#4A2D29" stroke-width="2.4" stroke-linecap="round"/>
-    <text x="130" y="130" text-anchor="middle" font-size="40" font-weight="bold" fill="#B91C1C">48→58%</text>
-    <text x="130" y="246" text-anchor="middle" font-size="18" font-weight="bold" fill="#4A2D29">login success</text>
-    <text x="130" y="268" text-anchor="middle" font-size="15" font-style="italic" fill="#6B4A3A">3 research cycles</text>
-  </g>
-  <g>
-    <ellipse cx="350" cy="246" rx="76" ry="20" fill="#9FC9E8" opacity="0.6"/>
-    <ellipse cx="350" cy="240" rx="64" ry="17" fill="#E9C98A" stroke="#4A2D29" stroke-width="2"/>
-    <path d="M320 234 q30 -20 60 0 z" fill="#7CB342" stroke="#4A2D29" stroke-width="2"/>
-    <path d="M368 230 q2 -16 -4 -28 M364 202 q-14 -2 -22 7 M364 202 q13 -7 24 0 M364 202 q-2 -10 -12 -12" fill="none" stroke="#4A2D29" stroke-width="2.4" stroke-linecap="round"/>
-    <text x="350" y="170" text-anchor="middle" font-size="40" font-weight="bold" fill="#B91C1C">138K</text>
-    <text x="350" y="286" text-anchor="middle" font-size="18" font-weight="bold" fill="#4A2D29">sign-ups in 24h</text>
-    <text x="350" y="308" text-anchor="middle" font-size="15" font-style="italic" fill="#6B4A3A">80% trades at peak</text>
-  </g>
-  <g>
-    <ellipse cx="570" cy="206" rx="76" ry="20" fill="#9FC9E8" opacity="0.6"/>
-    <ellipse cx="570" cy="200" rx="64" ry="17" fill="#E9C98A" stroke="#4A2D29" stroke-width="2"/>
-    <path d="M540 194 q30 -20 60 0 z" fill="#7CB342" stroke="#4A2D29" stroke-width="2"/>
-    <path d="M588 190 q2 -16 -4 -28 M584 162 q-14 -2 -22 7 M584 162 q13 -7 24 0 M584 162 q-2 -10 -12 -12" fill="none" stroke="#4A2D29" stroke-width="2.4" stroke-linecap="round"/>
-    <text x="570" y="130" text-anchor="middle" font-size="40" font-weight="bold" fill="#B91C1C">4</text>
-    <text x="570" y="246" text-anchor="middle" font-size="18" font-weight="bold" fill="#4A2D29">micro-interactions</text>
-    <text x="570" y="268" text-anchor="middle" font-size="15" font-style="italic" fill="#6B4A3A">coded &amp; shipped by me</text>
-  </g>
-  <g>
-    <ellipse cx="790" cy="246" rx="76" ry="20" fill="#9FC9E8" opacity="0.6"/>
-    <ellipse cx="790" cy="240" rx="64" ry="17" fill="#E9C98A" stroke="#4A2D29" stroke-width="2"/>
-    <path d="M760 234 q30 -20 60 0 z" fill="#7CB342" stroke="#4A2D29" stroke-width="2"/>
-    <path d="M808 230 q2 -16 -4 -28 M804 202 q-14 -2 -22 7 M804 202 q13 -7 24 0 M804 202 q-2 -10 -12 -12" fill="none" stroke="#4A2D29" stroke-width="2.4" stroke-linecap="round"/>
-    <text x="790" y="170" text-anchor="middle" font-size="40" font-weight="bold" fill="#B91C1C">+25%</text>
-    <text x="790" y="286" text-anchor="middle" font-size="18" font-weight="bold" fill="#4A2D29">Direct Debit adoption</text>
-    <text x="790" y="308" text-anchor="middle" font-size="15" font-style="italic" fill="#6B4A3A">18K vendors</text>
-  </g>
-  <g>
-    <ellipse cx="1010" cy="206" rx="76" ry="20" fill="#9FC9E8" opacity="0.6"/>
-    <ellipse cx="1010" cy="200" rx="64" ry="17" fill="#E9C98A" stroke="#4A2D29" stroke-width="2"/>
-    <path d="M980 194 q30 -20 60 0 z" fill="#7CB342" stroke="#4A2D29" stroke-width="2"/>
-    <path d="M1028 190 q2 -16 -4 -28 M1024 162 q-14 -2 -22 7 M1024 162 q13 -7 24 0 M1024 162 q-2 -10 -12 -12" fill="none" stroke="#4A2D29" stroke-width="2.4" stroke-linecap="round"/>
-    <text x="1010" y="130" text-anchor="middle" font-size="40" font-weight="bold" fill="#B91C1C">50→30%</text>
-    <text x="1010" y="246" text-anchor="middle" font-size="18" font-weight="bold" fill="#4A2D29">bounce rate</text>
-    <text x="1010" y="268" text-anchor="middle" font-size="15" font-style="italic" fill="#6B4A3A">reworked IA</text>
-  </g>
-    <!-- X marks the next treasure -->
-    <g transform="translate(1126 262)" stroke="#B91C1C" stroke-width="7" stroke-linecap="round">
-      <line x1="-16" y1="-16" x2="16" y2="16"/><line x1="16" y1="-16" x2="-16" y2="16"/>
+  <!-- Cartographic background: faint rhumb lines & subtle water wavelets -->
+  <g clip-path="url(#map-inner)">
+    <!-- Radiating rhumb lines from compass rose (1118, 78) -->
+    <g stroke="#6B4A3A" stroke-width="0.65" opacity="0.11">
+      <circle cx="1118" cy="78" r="170" fill="none" stroke-dasharray="3 5"/>
+      <circle cx="1118" cy="78" r="360" fill="none" stroke-dasharray="2 7"/>
+      <line x1="1118" y1="78" x2="1118" y2="-60"/>
+      <line x1="1118" y1="78" x2="1118" y2="420"/>
+      <line x1="1118" y1="78" x2="-40" y2="78"/>
+      <line x1="1118" y1="78" x2="1240" y2="78"/>
+      <line x1="1118" y1="78" x2="680" y2="-100"/>
+      <line x1="1118" y1="78" x2="1320" y2="-120"/>
+      <line x1="1118" y1="78" x2="800" y2="410"/>
+      <line x1="1118" y1="78" x2="260" y2="420"/>
+      <line x1="1118" y1="78" x2="-40" y2="280"/>
+      <line x1="1118" y1="78" x2="340" y2="-140"/>
+      <line x1="1118" y1="78" x2="1350" y2="310"/>
     </g>
-    <text x="1126" y="310" text-anchor="middle" font-size="15" font-style="italic" fill="#6B4A3A">next: yours?</text>
+
+    <!-- Secondary rhumb origin from lower-left navigation node (145, 345) -->
+    <g stroke="#6B4A3A" stroke-width="0.55" opacity="0.08">
+      <line x1="145" y1="345" x2="500" y2="-10"/>
+      <line x1="145" y1="345" x2="940" y2="345"/>
+      <line x1="145" y1="345" x2="145" y2="-10"/>
+      <line x1="145" y1="345" x2="1080" y2="120"/>
+    </g>
+
+    <!-- Open-water wavelets placed in clear sea pockets -->
+    <g fill="none" stroke="#6FA8CE" stroke-width="1.3" stroke-linecap="round" opacity="0.45">
+      <path d="M 244 76 q 6 -4 12 0 t 12 0"/>
+      <path d="M 250 83 q 5 -3 10 0 t 10 0"/>
+      <path d="M 656 72 q 6 -4 12 0 t 12 0"/>
+      <path d="M 662 79 q 5 -3 10 0 t 10 0"/>
+      <path d="M 862 84 q 6 -4 12 0 t 12 0"/>
+      <path d="M 445 294 q 6 -4 12 0 t 12 0"/>
+      <path d="M 655 322 q 6 -4 12 0 t 12 0"/>
+      <path d="M 944 334 q 6 -4 12 0 t 12 0"/>
+      <path d="M 226 322 q 6 -4 12 0 t 12 0"/>
+    </g>
   </g>
 
-  <!-- compass -->
-  <g transform="translate(1130 72)" fill="#4A2D29">
-    <circle r="34" fill="none" stroke="#4A2D29" stroke-width="2" opacity="0.6"/>
-    <path d="M0 -30 L7 0 L0 30 L-7 0 Z"/><path d="M-30 0 L0 -6 L30 0 L0 6 Z" opacity="0.5"/>
-    <text y="-40" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold">N</text>
+  <!-- Double-line cartographic border + corner tick marks -->
+  <rect x="14" y="14" width="1172" height="372" rx="10" fill="none" stroke="#4A2D29" stroke-width="1.4" opacity="0.44"/>
+  <rect x="21" y="21" width="1158" height="358" rx="7" fill="none" stroke="#4A2D29" stroke-width="0.9" opacity="0.22"/>
+  <g stroke="#4A2D29" stroke-width="1.3" stroke-linecap="round" opacity="0.48">
+    <!-- Corner brackets -->
+    <path d="M 28 28 h 12 M 28 28 v 12"/>
+    <path d="M 1172 28 h -12 M 1172 28 v 12"/>
+    <path d="M 28 372 h 12 M 28 372 v -12"/>
+    <path d="M 1172 372 h -12 M 1172 372 v -12"/>
+    <!-- Margin degree ticks -->
+    <line x1="200" y1="14" x2="200" y2="21"/><line x1="400" y1="14" x2="400" y2="21"/>
+    <line x1="600" y1="14" x2="600" y2="21"/><line x1="800" y1="14" x2="800" y2="21"/>
+    <line x1="1000" y1="14" x2="1000" y2="21"/>
+    <line x1="200" y1="379" x2="200" y2="386"/><line x1="400" y1="379" x2="400" y2="386"/>
+    <line x1="600" y1="379" x2="600" y2="386"/><line x1="800" y1="379" x2="800" y2="386"/>
+    <line x1="1000" y1="379" x2="1000" y2="386"/>
+    <line x1="14" y1="130" x2="21" y2="130"/><line x1="14" y1="270" x2="21" y2="270"/>
+    <line x1="1179" y1="130" x2="1186" y2="130"/><line x1="1179" y1="270" x2="1186" y2="270"/>
+  </g>
+
+  <!-- Subtle cartographic scale & title footer (bottom-left) -->
+  <g transform="translate(42 354)" opacity="0.65">
+    <text x="0" y="0" font-family="Georgia, 'Times New Roman', serif" font-size="9.5" font-weight="bold" letter-spacing="2.2" fill="#4A2D29">VOYAGE LOGBOOK · VERIFIED MILESTONES</text>
+    <g transform="translate(0 7)" stroke="#4A2D29" stroke-width="1">
+      <line x1="0" y1="0" x2="72" y2="0"/>
+      <line x1="0" y1="-3" x2="0" y2="3"/>
+      <line x1="24" y1="-2.5" x2="24" y2="2.5"/>
+      <line x1="48" y1="-2.5" x2="48" y2="2.5"/>
+      <line x1="72" y1="-3" x2="72" y2="3"/>
+      <rect x="0" y="-1.5" width="24" height="3" fill="#4A2D29" stroke="none"/>
+      <rect x="48" y="-1.5" width="24" height="3" fill="#4A2D29" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- Detailed 8-point Compass Rose (top-right, clear of route) -->
+  <g transform="translate(1118 78)" fill="#4A2D29">
+    <circle r="33" fill="#FBF5E8" fill-opacity="0.55" stroke="#4A2D29" stroke-width="1.3" opacity="0.72"/>
+    <circle r="28" fill="none" stroke="#4A2D29" stroke-width="0.7" opacity="0.45"/>
+    <!-- 16 degree ticks -->
+    <g stroke="#4A2D29" stroke-width="0.8" opacity="0.55">
+      <line x1="0" y1="-33" x2="0" y2="-28"/><line x1="0" y1="28" x2="0" y2="33"/>
+      <line x1="-33" y1="0" x2="-28" y2="0"/><line x1="28" y1="0" x2="33" y2="0"/>
+      <line x1="-23.3" y1="-23.3" x2="-19.8" y2="-19.8"/><line x1="19.8" y1="19.8" x2="23.3" y2="23.3"/>
+      <line x1="23.3" y1="-23.3" x2="19.8" y2="-19.8"/><line x1="-19.8" y1="19.8" x2="-23.3" y2="23.3"/>
+    </g>
+    <!-- Intercardinal points -->
+    <g opacity="0.68">
+      <polygon points="0,0 4,-4 17,-17 3,0" fill="#4A2D29"/>
+      <polygon points="0,0 4,-4 17,-17 0,-3" fill="#D4B584"/>
+      <polygon points="0,0 4,4 17,17 0,3" fill="#4A2D29"/>
+      <polygon points="0,0 4,4 17,17 3,0" fill="#D4B584"/>
+      <polygon points="0,0 -4,4 -17,17 -3,0" fill="#4A2D29"/>
+      <polygon points="0,0 -4,4 -17,17 0,3" fill="#D4B584"/>
+      <polygon points="0,0 -4,-4 -17,-17 0,-3" fill="#4A2D29"/>
+      <polygon points="0,0 -4,-4 -17,-17 -3,0" fill="#D4B584"/>
+    </g>
+    <!-- Cardinal split-shaded needles -->
+    <polygon points="0,-27 5,-5 0,0" fill="#B91C1C"/>
+    <polygon points="0,-27 -5,-5 0,0" fill="#4A2D29"/>
+    <polygon points="0,27 5,5 0,0" fill="#DFC59B" stroke="#4A2D29" stroke-width="0.6"/>
+    <polygon points="0,27 -5,5 0,0" fill="#4A2D29"/>
+    <polygon points="27,0 5,5 0,0" fill="#4A2D29"/>
+    <polygon points="27,0 5,-5 0,0" fill="#DFC59B" stroke="#4A2D29" stroke-width="0.6"/>
+    <polygon points="-27,0 -5,-5 0,0" fill="#4A2D29"/>
+    <polygon points="-27,0 -5,5 0,0" fill="#DFC59B" stroke="#4A2D29" stroke-width="0.6"/>
+    <circle r="3.4" fill="#B91C1C" stroke="#4A2D29" stroke-width="1"/>
+    <!-- Cardinal labels -->
+    <g font-family="Georgia, 'Times New Roman', serif" font-size="11" font-weight="bold" text-anchor="middle">
+      <text x="0" y="-37" fill="#B91C1C">N</text>
+      <text x="0" y="45" fill="#4A2D29" font-size="9.5" opacity="0.8">S</text>
+      <text x="41" y="3.5" fill="#4A2D29" font-size="9.5" opacity="0.8">E</text>
+      <text x="-41" y="3.5" fill="#4A2D29" font-size="9.5" opacity="0.8">W</text>
+    </g>
+  </g>
+
+  <!-- Animated sea voyage route (strictly in open water between shorelines) -->
+  <g fill="none" stroke="#4A2D29" stroke-width="2.4" stroke-dasharray="7 6" stroke-linecap="round" opacity="0.68">
+    <path d="M 44 152 Q 53 146 66 146">
+      <animate attributeName="stroke-dashoffset" from="0" to="-26" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 206 146 C 242 146, 242 214, 276 214">
+      <animate attributeName="stroke-dashoffset" from="0" to="-26" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 416 214 C 450 214, 450 146, 486 146">
+      <animate attributeName="stroke-dashoffset" from="0" to="-26" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 626 146 C 660 146, 660 214, 696 214">
+      <animate attributeName="stroke-dashoffset" from="0" to="-26" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 836 214 C 870 214, 870 146, 906 146">
+      <animate attributeName="stroke-dashoffset" from="0" to="-26" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 1044 146 C 1094 146, 1116 180, 1116 232">
+      <animate attributeName="stroke-dashoffset" from="0" to="-26" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <!-- Start anchor dot & subtle sea waypoint dots -->
+  <circle cx="43" cy="152" r="3.5" fill="#4A2D29" opacity="0.7"/>
+  <circle cx="241" cy="180" r="2.2" fill="#B91C1C" opacity="0.6"/>
+  <circle cx="451" cy="180" r="2.2" fill="#B91C1C" opacity="0.6"/>
+  <circle cx="661" cy="180" r="2.2" fill="#B91C1C" opacity="0.6"/>
+  <circle cx="871" cy="180" r="2.2" fill="#B91C1C" opacity="0.6"/>
+
+  <!-- ===================================================================== -->
+  <!-- ISLAND 1: LIGHTHOUSE CAPE (cx=135, shoreline cy=148) — 45→65%         -->
+  <!-- ===================================================================== -->
+  <g id="island-1">
+    <!-- Sea glow & coastal ripples -->
+    <ellipse cx="135" cy="150" rx="74" ry="22" fill="url(#sea-glow)"/>
+    <path d="M 70 151 q 15 8 38 7 q 28 3 54 -2 q 24 4 38 -5" fill="none" stroke="#6EA8CE" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
+    <path d="M 82 158 q 28 7 62 4 q 26 2 44 -4" fill="none" stroke="#6EA8CE" stroke-width="1" stroke-linecap="round" opacity="0.4"/>
+
+    <!-- Rocky headland + sandy spit silhouette -->
+    <g filter="url(#island-shadow)">
+      <path d="M 74 149 C 78 136, 98 124, 126 123 C 148 122, 166 129, 179 138 C 190 142, 198 146, 195 151 C 184 157, 152 158, 126 156 C 98 157, 79 155, 74 149 Z"
+            fill="url(#sand-sun)" stroke="#4A2D29" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Elevated rocky bluff on west side -->
+      <path d="M 88 144 C 93 128, 114 115, 134 116 C 148 117, 156 127, 162 138 C 145 142, 112 146, 88 144 Z"
+            fill="url(#sand-cliff)" stroke="#4A2D29" stroke-width="1.4" stroke-linejoin="round"/>
+      <!-- Lush meadow cap -->
+      <path d="M 94 142 C 102 129, 118 122, 135 123 C 147 124, 154 132, 158 140 C 138 143, 112 144, 94 142 Z"
+            fill="#7CB342" stroke="#4A2D29" stroke-width="1.2"/>
+      <!-- Sunlit grass highlight -->
+      <path d="M 102 138 C 110 130, 122 126, 136 127 C 142 128, 146 132, 148 136 C 132 139, 114 140, 102 138 Z"
+            fill="#9CCC65" opacity="0.55"/>
+    </g>
+
+    <!-- Coastal boulders -->
+    <path d="M 176 148 q 5 -7 12 -3 q 5 3 2 7 q -8 2 -14 -4 z" fill="#9E8B7B" stroke="#4A2D29" stroke-width="1.2"/>
+    <path d="M 79 149 q 4 -5 9 -2 q 3 3 0 6 q -6 1 -9 -4 z" fill="#8C7766" stroke="#4A2D29" stroke-width="1.1"/>
+
+    <!-- Tree A (left): Gnarled coastal broadleaf tree with 3-lobe layered canopy -->
+    <path d="M 100 137 Q 98 126 102 118 M 100 126 Q 94 121 91 119 M 101 124 Q 106 120 109 118" fill="none" stroke="#5A3828" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="92" cy="117" r="7.5" fill="#4D7E2B" stroke="#4A2D29" stroke-width="1.2"/>
+    <circle cx="109" cy="116" r="7" fill="#5E9434" stroke="#4A2D29" stroke-width="1.2"/>
+    <circle cx="101" cy="109" r="8.5" fill="#7CB342" stroke="#4A2D29" stroke-width="1.2"/>
+    <path d="M 97 106 q 4 -4 8 0" fill="none" stroke="#B7E07B" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Tree B (mid-right): Tall 3-tiered coastal pine conifer -->
+    <line x1="150" y1="138" x2="150" y2="104" stroke="#5A3828" stroke-width="2.2" stroke-linecap="round"/>
+    <polygon points="150,113 139,130 161,130" fill="#467627" stroke="#4A2D29" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="150,104 141,120 159,120" fill="#639A38" stroke="#4A2D29" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="150,95 143,110 157,110" fill="#85BC4B" stroke="#4A2D29" stroke-width="1.2" stroke-linejoin="round"/>
+
+    <!-- Tree C (far right): Smaller coastal wind-swept pine -->
+    <line x1="164" y1="142" x2="165" y2="122" stroke="#5A3828" stroke-width="1.8" stroke-linecap="round"/>
+    <polygon points="165,123 157,136 173,136" fill="#558B2F" stroke="#4A2D29" stroke-width="1.1" stroke-linejoin="round"/>
+    <polygon points="165,115 159,127 171,127" fill="#7CB342" stroke="#4A2D29" stroke-width="1.1" stroke-linejoin="round"/>
+
+    <!-- Hero Landmark: Red-and-cream striped Lighthouse + warm beacon glow -->
+    <circle cx="126" cy="79" r="19" fill="url(#beacon-glow)"/>
+    <path d="M 118 124 L 121 88 L 131 88 L 134 124 Z" fill="#FFF8EC" stroke="#4A2D29" stroke-width="1.4" stroke-linejoin="round"/>
+    <!-- Crimson stripes -->
+    <polygon points="119.3,111 132.7,111 133.4,118 118.6,118" fill="#B91C1C"/>
+    <polygon points="120.3,97 131.7,97 132.3,104 119.7,104" fill="#B91C1C"/>
+    <path d="M 118 124 L 121 88 L 131 88 L 134 124 Z" fill="none" stroke="#4A2D29" stroke-width="1.4" stroke-linejoin="round"/>
+    <!-- Gallery & lantern room -->
+    <rect x="118.5" y="85" width="15" height="3.2" rx="1" fill="#4A2D29"/>
+    <rect x="121.5" y="76" width="9" height="9" fill="#FFE082" stroke="#4A2D29" stroke-width="1.2"/>
+    <polygon points="120,76 126,68 132,76" fill="#B91C1C" stroke="#4A2D29" stroke-width="1.2" stroke-linejoin="round"/>
+    <line x1="126" y1="68" x2="126" y2="64" stroke="#4A2D29" stroke-width="1.3" stroke-linecap="round"/>
+
+    <!-- Shoreline tuft accents -->
+    <path d="M 112 141 q -2 -4 -4 -5 M 112 141 q 2 -4 4 -5" fill="none" stroke="#4D7E2B" stroke-width="1.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- ISLAND 2: TWIN-PALM COVE (cx=345, shoreline cy=216) — 4.4×            -->
+  <!-- ===================================================================== -->
+  <g id="island-2">
+    <!-- Sea glow & lagoon cove ripples -->
+    <ellipse cx="345" cy="218" rx="74" ry="22" fill="url(#sea-glow)"/>
+    <path d="M 282 220 q 18 7 42 5 q 26 4 50 -2 q 18 4 34 -4" fill="none" stroke="#6EA8CE" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Crescent island wrapping a turquoise lagoon bay -->
+    <g filter="url(#island-shadow)">
+      <path d="M 284 218 C 287 201, 310 190, 344 190 C 378 190, 403 200, 407 216 C 401 224, 384 226, 372 221 C 362 212, 336 211, 326 221 C 312 226, 290 225, 284 218 Z"
+            fill="url(#sand-sun)" stroke="#4A2D29" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Inner lagoon shallow water -->
+      <path d="M 326 221 C 334 211, 362 211, 372 221 C 360 227, 338 227, 326 221 Z"
+            fill="#85C1E9" stroke="#5D9EC9" stroke-width="1" opacity="0.85"/>
+      <!-- Tropical lush foliage carpet -->
+      <path d="M 297 213 C 304 197, 325 192, 346 193 C 368 193, 386 199, 394 212 C 376 207, 322 206, 297 213 Z"
+            fill="#7CB342" stroke="#4A2D29" stroke-width="1.2"/>
+    </g>
+
+    <!-- Small wooden pier extending into cove -->
+    <line x1="349" y1="213" x2="349" y2="225" stroke="#5A3828" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="346.5" y1="217" x2="351.5" y2="217" stroke="#8D6E63" stroke-width="1"/>
+    <line x1="346.5" y1="221" x2="351.5" y2="221" stroke="#8D6E63" stroke-width="1"/>
+
+    <!-- Tree A (center-back): Dense multi-layered jungle banyan tree -->
+    <line x1="344" y1="201" x2="344" y2="186" stroke="#5A3828" stroke-width="2.4"/>
+    <circle cx="335" cy="186" r="8" fill="#467627" stroke="#4A2D29" stroke-width="1.2"/>
+    <circle cx="353" cy="186" r="8" fill="#558B2F" stroke="#4A2D29" stroke-width="1.2"/>
+    <circle cx="344" cy="179" r="9.5" fill="#7CB342" stroke="#4A2D29" stroke-width="1.2"/>
+    <path d="M 340 176 q 4 -3 8 0" fill="none" stroke="#AED581" stroke-width="1.4" stroke-linecap="round"/>
+
+    <!-- Tree B (left): Curved segmented-trunk coconut palm leaning left -->
+    <path d="M 323 206 Q 317 184 307 166" fill="none" stroke="#6D4C3D" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M 323 206 Q 317 184 307 166" fill="none" stroke="#A1887F" stroke-width="1.2" stroke-dasharray="2 4"/>
+    <!-- Coconuts -->
+    <circle cx="306" cy="169" r="2.2" fill="#5A3828"/>
+    <circle cx="310" cy="170" r="2.2" fill="#4A2D29"/>
+    <!-- 6 arched palm fronds -->
+    <path d="M 307 166 Q 290 158 282 168 Q 293 164 307 166 Z" fill="#558B2F" stroke="#4A2D29" stroke-width="1"/>
+    <path d="M 307 166 Q 292 149 286 155 Q 297 156 307 166 Z" fill="#7CB342" stroke="#4A2D29" stroke-width="1"/>
+    <path d="M 307 166 Q 306 146 316 148 Q 311 155 307 166 Z" fill="#8BC34A" stroke="#4A2D29" stroke-width="1"/>
+    <path d="M 307 166 Q 324 152 331 163 Q 319 161 307 166 Z" fill="#7CB342" stroke="#4A2D29" stroke-width="1"/>
+    <path d="M 307 166 Q 322 164 326 176 Q 317 170 307 166 Z" fill="#4D7E2B" stroke="#4A2D29" stroke-width="1"/>
+    <path d="M 307 166 Q 295 168 292 178 Q 300 172 307 166 Z" fill="#467627" stroke="#4A2D29" stroke-width="1"/>
+
+    <!-- Tree C (right): Taller curved coconut palm leaning right -->
+    <path d="M 365 205 Q 373 178 384 156" fill="none" stroke="#6D4C3D" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M 365 205 Q 373 178 384 156" fill="none" stroke="#A1887F" stroke-width="1.2" stroke-dasharray="2 4"/>
+    <circle cx="382" cy="159" r="2.3" fill="#5A3828"/>
+    <circle cx="386" cy="160" r="2.1" fill="#4A2D29"/>
+    <path d="M 384 156 Q 367 146 359 157 Q 371 153 384 156 Z" fill="#7CB342" stroke="#4A2D29" stroke-width="1"/>
+    <path d="M 384 156 Q 375 137 386 138 Q 384 147 384 156 Z" fill="#8BC34A" stroke="#4A2D29" stroke-width="1"/>
+    <path d="M 384 156 Q 400 142 409 154 Q 396 151 384 156 Z" fill="#7CB342" stroke="#4A2D29" stroke-width="1"/>
+    <path d="M 384 156 Q 402 155 408 168 Q 395 162 384 156 Z" fill="#558B2F" stroke="#4A2D29" stroke-width="1"/>
+    <path d="M 384 156 Q 392 166 393 177 Q 387 167 384 156 Z" fill="#467627" stroke="#4A2D29" stroke-width="1"/>
+    <path d="M 384 156 Q 369 160 366 170 Q 375 163 384 156 Z" fill="#4D7E2B" stroke="#4A2D29" stroke-width="1"/>
+
+    <!-- Tropical fern & banana bush clusters at cove flanks -->
+    <path d="M 294 214 q -5 -9 -1 -12 q 4 4 4 11 q 3 -9 7 -8 q -1 6 -3 10 z" fill="#558B2F" stroke="#4A2D29" stroke-width="1"/>
+    <circle cx="390" cy="210" r="5" fill="#689F38" stroke="#4A2D29" stroke-width="1"/>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- ISLAND 3: VOLCANIC PEAK (cx=555, shoreline cy=148) — 138K             -->
+  <!-- ===================================================================== -->
+  <g id="island-3">
+    <!-- Sea glow & coastal ripples -->
+    <ellipse cx="555" cy="150" rx="75" ry="22" fill="url(#sea-glow)"/>
+    <path d="M 488 152 q 22 6 48 4 q 30 4 54 -1 q 18 3 32 -4" fill="none" stroke="#6EA8CE" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Wide volcanic island base -->
+    <g filter="url(#island-shadow)">
+      <path d="M 492 149 C 498 134, 520 124, 555 123 C 590 124, 614 134, 619 149 C 606 157, 578 158, 555 157 C 526 158, 502 156, 492 149 Z"
+            fill="url(#sand-sun)" stroke="#4A2D29" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Fertile foothill ring -->
+      <path d="M 505 144 C 514 131, 535 126, 556 126 C 578 126, 598 132, 606 144 C 584 147, 528 147, 505 144 Z"
+            fill="#689F38" stroke="#4A2D29" stroke-width="1.2"/>
+    </g>
+
+    <!-- Twin-ridged Volcano Peak + Caldera Glint -->
+    <path d="M 516 140 L 543 79 L 552 82 L 560 79 L 593 140 C 570 144, 538 144, 516 140 Z"
+          fill="url(#volcano-shade)" stroke="#4A2D29" stroke-width="1.6" stroke-linejoin="round"/>
+    <!-- Sunlit left mountain ridge facet -->
+    <path d="M 516 140 L 543 79 L 552 82 L 547 142 C 534 142, 524 141, 516 140 Z"
+          fill="#B39682" opacity="0.5"/>
+    <!-- Caldera rim & warm magma glow -->
+    <ellipse cx="551.5" cy="79" rx="9" ry="3.2" fill="#4A2D29"/>
+    <ellipse cx="551.5" cy="79" rx="5.5" ry="1.8" fill="#E65100"/>
+    <ellipse cx="551.5" cy="78.8" rx="2.8" ry="1" fill="#FFD54F"/>
+    <!-- Curled smoke wisps (strictly y >= 42) -->
+    <g fill="none" stroke="#8C7366" stroke-width="1.6" stroke-linecap="round" opacity="0.62">
+      <path d="M 550 72 C 546 65, 556 60, 552 52 C 549 46, 557 42, 563 44"/>
+      <path d="M 556 68 C 562 63, 558 56, 565 51" opacity="0.7"/>
+    </g>
+
+    <!-- Left slope: Cluster of 3 multi-tiered alpine fir trees -->
+    <g>
+      <line x1="510" y1="142" x2="510" y2="117" stroke="#4A2D29" stroke-width="1.8"/>
+      <polygon points="510,122 502,135 518,135" fill="#467627" stroke="#4A2D29" stroke-width="1.1" stroke-linejoin="round"/>
+      <polygon points="510,114 504,126 516,126" fill="#689F38" stroke="#4A2D29" stroke-width="1.1" stroke-linejoin="round"/>
+
+      <line x1="523" y1="139" x2="523" y2="108" stroke="#4A2D29" stroke-width="2"/>
+      <polygon points="523,119 514,133 532,133" fill="#3E6B24" stroke="#4A2D29" stroke-width="1.1" stroke-linejoin="round"/>
+      <polygon points="523,110 515,123 531,123" fill="#5E8E31" stroke="#4A2D29" stroke-width="1.1" stroke-linejoin="round"/>
+      <polygon points="523,101 517,113 529,113" fill="#85BC4B" stroke="#4A2D29" stroke-width="1.1" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Right slope: Lush broadleaf rainforest trees + leaning shore palm -->
+    <g>
+      <circle cx="586" cy="130" r="7.5" fill="#4D7E2B" stroke="#4A2D29" stroke-width="1.1"/>
+      <circle cx="595" cy="133" r="6.5" fill="#7CB342" stroke="#4A2D29" stroke-width="1.1"/>
+      <path d="M 603 141 Q 609 124 616 112" fill="none" stroke="#6D4C3D" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 616 112 Q 604 105 599 113 Q 608 111 616 112 Z" fill="#7CB342" stroke="#4A2D29" stroke-width="1"/>
+      <path d="M 616 112 Q 614 98 622 101 Q 618 107 616 112 Z" fill="#8BC34A" stroke="#4A2D29" stroke-width="1"/>
+      <path d="M 616 112 Q 628 104 632 114 Q 623 111 616 112 Z" fill="#558B2F" stroke="#4A2D29" stroke-width="1"/>
+      <path d="M 616 112 Q 626 117 627 125 Q 620 118 616 112 Z" fill="#467627" stroke="#4A2D29" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- ISLAND 4: HARBOR FORT (cx=765, shoreline cy=216) — 10K+               -->
+  <!-- ===================================================================== -->
+  <g id="island-4">
+    <!-- Sea glow & harbor ripples -->
+    <ellipse cx="765" cy="218" rx="74" ry="22" fill="url(#sea-glow)"/>
+    <path d="M 702 220 q 20 6 44 4 q 28 3 52 -2 q 16 4 30 -3" fill="none" stroke="#6EA8CE" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Terraced headland & harbor quay -->
+    <g filter="url(#island-shadow)">
+      <path d="M 704 217 C 708 202, 728 192, 764 191 C 798 191, 820 201, 825 217 C 814 225, 784 226, 765 225 C 736 226, 712 224, 704 217 Z"
+            fill="url(#sand-sun)" stroke="#4A2D29" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Terraced green hill on left/center -->
+      <path d="M 716 213 C 724 196, 746 190, 772 192 C 790 194, 801 202, 806 213 C 782 216, 738 216, 716 213 Z"
+            fill="#7CB342" stroke="#4A2D29" stroke-width="1.2"/>
+    </g>
+
+    <!-- Stone quay wall & small harbor pier -->
+    <rect x="787" y="209" width="24" height="7" rx="1.5" fill="#A69585" stroke="#4A2D29" stroke-width="1.2"/>
+    <line x1="811" y1="214" x2="824" y2="217" stroke="#5A3828" stroke-width="2.8" stroke-linecap="round"/>
+
+    <!-- Tree A & B (left hillside): Two scalloped broadleaf olive/oak trees -->
+    <line x1="726" y1="209" x2="726" y2="195" stroke="#5A3828" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="720" cy="194" r="6.5" fill="#4D7E2B" stroke="#4A2D29" stroke-width="1.1"/>
+    <circle cx="732" cy="194" r="6" fill="#689F38" stroke="#4A2D29" stroke-width="1.1"/>
+    <circle cx="726" cy="187" r="7.5" fill="#85BC4B" stroke="#4A2D29" stroke-width="1.1"/>
+
+    <line x1="742" y1="206" x2="742" y2="192" stroke="#5A3828" stroke-width="2"/>
+    <circle cx="742" cy="189" r="7" fill="#558B2F" stroke="#4A2D29" stroke-width="1.1"/>
+    <circle cx="746" cy="185" r="5" fill="#9CCC65" opacity="0.6"/>
+
+    <!-- Hero Landmark: Crenellated Stone Harbor Fort + Crimson Pennant -->
+    <g>
+      <!-- Main bastion -->
+      <rect x="756" y="177" width="32" height="29" rx="1" fill="#D9CCB9" stroke="#4A2D29" stroke-width="1.4"/>
+      <rect x="774" y="177" width="14" height="29" fill="#BFB09B" opacity="0.65"/>
+      <!-- Battlements -->
+      <path d="M 754 177 h 36 v -5 h -6 v 3 h -5 v -3 h -6 v 3 h -5 v -3 h -6 v 3 h -4 Z"
+            fill="#E6DACA" stroke="#4A2D29" stroke-width="1.3" stroke-linejoin="round"/>
+      <!-- Watchtower turret -->
+      <rect x="765" y="160" width="14" height="17" fill="#E6DACA" stroke="#4A2D29" stroke-width="1.3"/>
+      <path d="M 764 160 h 16 v -4 h -4 v 2 h -4 v -2 h -4 v 2 h -4 Z"
+            fill="#D9CCB9" stroke="#4A2D29" stroke-width="1.2" stroke-linejoin="round"/>
+      <!-- Arched timber gate & arrow slit -->
+      <path d="M 768 206 v -9 a 4 4 0 0 1 8 0 v 9 z" fill="#5A3828" stroke="#4A2D29" stroke-width="1.1"/>
+      <rect x="771" y="165" width="2.2" height="6" rx="1" fill="#4A2D29"/>
+      <!-- Flagpole & fluttering crimson pennant -->
+      <line x1="772" y1="156" x2="772" y2="140" stroke="#4A2D29" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M 772 141 Q 781 138 790 143 Q 782 147 772 147 Z" fill="#B91C1C" stroke="#4A2D29" stroke-width="1"/>
+    </g>
+
+    <!-- Tree C & D (right of fort): Two tall slender Mediterranean cypresses -->
+    <line x1="796" y1="208" x2="796" y2="195" stroke="#5A3828" stroke-width="1.8"/>
+    <path d="M 796 168 C 791 178, 790 192, 792 200 C 794 202, 798 202, 800 200 C 802 192, 801 178, 796 168 Z"
+          fill="#467627" stroke="#4A2D29" stroke-width="1.2"/>
+    <path d="M 795 172 C 793 180, 793 190, 794 196" fill="none" stroke="#7CB342" stroke-width="1.3" stroke-linecap="round"/>
+
+    <line x1="806" y1="209" x2="806" y2="199" stroke="#5A3828" stroke-width="1.6"/>
+    <path d="M 806 177 C 802 185, 801 196, 803 202 C 805 203, 807 203, 809 202 C 811 196, 810 185, 806 177 Z"
+          fill="#5E8E31" stroke="#4A2D29" stroke-width="1.1"/>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- ISLAND 5: CORAL ATOLL (cx=975, shoreline cy=148) — 4 UI               -->
+  <!-- ===================================================================== -->
+  <g id="island-5">
+    <!-- Sea glow & outer reef contour -->
+    <ellipse cx="975" cy="150" rx="74" ry="22" fill="url(#sea-glow)"/>
+    <path d="M 912 152 q 20 7 46 5 q 28 3 50 -2 q 16 3 28 -4" fill="none" stroke="#6EA8CE" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Curved atoll ring + inner turquoise lagoon + secondary sandbar islet -->
+    <g filter="url(#island-shadow)">
+      <!-- Main curved coral rim -->
+      <path d="M 913 148 C 917 132, 942 123, 974 123 C 1002 123, 1022 131, 1028 143 C 1018 148, 1004 146, 995 141 C 982 134, 956 135, 945 146 C 934 155, 916 155, 913 148 Z"
+            fill="url(#sand-sun)" stroke="#4A2D29" stroke-width="1.7" stroke-linejoin="round"/>
+      <!-- Secondary lower sandbar motu -->
+      <path d="M 982 153 C 992 146, 1024 146, 1034 151 C 1026 157, 996 158, 982 153 Z"
+            fill="url(#sand-sun)" stroke="#4A2D29" stroke-width="1.5" stroke-linejoin="round"/>
+      <!-- Inner crystal lagoon pool -->
+      <ellipse cx="970" cy="145" rx="22" ry="7.5" fill="#81C3EC" stroke="#5B9EC9" stroke-width="1" opacity="0.88"/>
+      <!-- Coral reef accents -->
+      <circle cx="956" cy="147" r="2.2" fill="#D96B52" opacity="0.85"/>
+      <circle cx="961" cy="149" r="1.6" fill="#E68A6E" opacity="0.85"/>
+      <circle cx="984" cy="144" r="1.9" fill="#D96B52" opacity="0.85"/>
+    </g>
+
+    <!-- Lush tropical vegetation on main islet -->
+    <path d="M 922 145 C 928 131, 946 125, 965 126 C 978 126, 988 130, 994 136 C 974 134, 944 137, 922 145 Z"
+          fill="#7CB342" stroke="#4A2D29" stroke-width="1.1"/>
+
+    <!-- Tree A (left): Prop-rooted mangrove / banyan tree with lush 3-tone crown -->
+    <path d="M 936 139 L 936 120 M 936 134 Q 930 137 928 141 M 936 134 Q 942 137 944 141" fill="none" stroke="#5A3828" stroke-width="2.1" stroke-linecap="round"/>
+    <circle cx="928" cy="120" r="7.5" fill="#467627" stroke="#4A2D29" stroke-width="1.1"/>
+    <circle cx="944" cy="120" r="7.5" fill="#558B2F" stroke="#4A2D29" stroke-width="1.1"/>
+    <circle cx="936" cy="113" r="9" fill="#7CB342" stroke="#4A2D29" stroke-width="1.1"/>
+    <path d="M 932 110 q 4 -3 8 0" fill="none" stroke="#AED581" stroke-width="1.4" stroke-linecap="round"/>
+
+    <!-- Tree B (center-top): Sweeping arched lagoon palm -->
+    <path d="M 962 132 Q 966 112 976 96" fill="none" stroke="#6D4C3D" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 962 132 Q 966 112 976 96" fill="none" stroke="#A1887F" stroke-width="1.1" stroke-dasharray="2 3.5"/>
+    <circle cx="975" cy="99" r="2" fill="#5A3828"/>
+    <path d="M 976 96 Q 960 88 954 98 Q 965 95 976 96 Z" fill="#7CB342" stroke="#4A2D29" stroke-width="1"/>
+    <path d="M 976 96 Q 967 80 978 81 Q 976 89 976 96 Z" fill="#8BC34A" stroke="#4A2D29" stroke-width="1"/>
+    <path d="M 976 96 Q 992 84 999 95 Q 988 93 976 96 Z" fill="#7CB342" stroke="#4A2D29" stroke-width="1"/>
+    <path d="M 976 96 Q 993 96 997 107 Q 986 101 976 96 Z" fill="#558B2F" stroke="#4A2D29" stroke-width="1"/>
+    <path d="M 976 96 Q 964 102 961 111 Q 969 104 976 96 Z" fill="#467627" stroke="#4A2D29" stroke-width="1"/>
+
+    <!-- Shipwright hut + crimson pennant mast on coral shelf -->
+    <polygon points="994,138 1002,128 1010,138" fill="#B91C1C" stroke="#4A2D29" stroke-width="1.2" stroke-linejoin="round"/>
+    <rect x="996" y="138" width="12" height="7" fill="#EFE0C4" stroke="#4A2D29" stroke-width="1.2"/>
+    <line x1="1014" y1="142" x2="1014" y2="122" stroke="#4A2D29" stroke-width="1.3"/>
+    <polygon points="1014,123 1021,132 1014,134" fill="#FFF8EC" stroke="#4A2D29" stroke-width="1"/>
+
+    <!-- Tree C (sandbar motu): Mini palm + coastal bush -->
+    <path d="M 1026 150 Q 1030 140 1035 133" fill="none" stroke="#6D4C3D" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 1035 133 Q 1027 129 1024 135 Q 1030 133 1035 133 Z" fill="#7CB342" stroke="#4A2D29" stroke-width="0.9"/>
+    <path d="M 1035 133 Q 1036 124 1042 126 Q 1038 129 1035 133 Z" fill="#8BC34A" stroke="#4A2D29" stroke-width="0.9"/>
+    <path d="M 1035 133 Q 1044 131 1047 138 Q 1040 135 1035 133 Z" fill="#558B2F" stroke="#4A2D29" stroke-width="0.9"/>
+    <circle cx="1008" cy="150" r="4" fill="#689F38" stroke="#4A2D29" stroke-width="1"/>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- FINAL MARKER: RED X & "next: yours?"                                  -->
+  <!-- ===================================================================== -->
+  <g id="next-x">
+    <circle cx="1116" cy="260" r="24" fill="#B91C1C" opacity="0.09"/>
+    <g transform="translate(1116 260)" stroke="#B91C1C" stroke-width="6.5" stroke-linecap="round">
+      <line x1="-14" y1="-14" x2="14" y2="14"/>
+      <line x1="14" y1="-14" x2="-14" y2="14"/>
+    </g>
+    <text x="1116" y="304" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" font-style="italic" font-weight="bold" fill="#6B4A3A">next: yours?</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- TYPOGRAPHY & METRIC BADGE RHYTHM (Sans-serif UI hierarchy)            -->
+  <!-- ===================================================================== -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <!-- Island 1: 45→65% / Web KYC activation / +12K/mo · 5m→1:46 -->
+    <text x="135" y="202" font-size="32" font-weight="800" letter-spacing="-0.6" fill="#B91C1C">45→65%</text>
+    <text x="135" y="224" font-size="15" font-weight="700" fill="#4A2D29">Web KYC activation</text>
+    <rect x="61" y="233" width="148" height="22" rx="11" fill="#EFE0C4" stroke="#C8AB81" stroke-width="1"/>
+    <text x="135" y="248" font-size="11.5" font-weight="600" fill="#5C3D2E">+12K/mo · 5m→1:46</text>
+
+    <!-- Island 2: 4.4× / buy conversions / PostHog A/B · #1.1 SEO -->
+    <text x="345" y="270" font-size="32" font-weight="800" letter-spacing="-0.6" fill="#B91C1C">4.4×</text>
+    <text x="345" y="292" font-size="15" font-weight="700" fill="#4A2D29">buy conversions</text>
+    <rect x="261" y="301" width="168" height="22" rx="11" fill="#EFE0C4" stroke="#C8AB81" stroke-width="1"/>
+    <text x="345" y="316" font-size="11.5" font-weight="600" fill="#5C3D2E">PostHog A/B · #1.1 SEO</text>
+
+    <!-- Island 3: 138K / sign-ups in 24h / 80% trades at peak -->
+    <text x="555" y="202" font-size="32" font-weight="800" letter-spacing="-0.6" fill="#B91C1C">138K</text>
+    <text x="555" y="224" font-size="15" font-weight="700" fill="#4A2D29">sign-ups in 24h</text>
+    <rect x="482" y="233" width="146" height="22" rx="11" fill="#EFE0C4" stroke="#C8AB81" stroke-width="1"/>
+    <text x="555" y="248" font-size="11.5" font-weight="600" fill="#5C3D2E">80% trades at peak</text>
+
+    <!-- Island 4: 10K+ / Copy Trading MVP / 500 verified traders -->
+    <text x="765" y="270" font-size="32" font-weight="800" letter-spacing="-0.6" fill="#B91C1C">10K+</text>
+    <text x="765" y="292" font-size="15" font-weight="700" fill="#4A2D29">Copy Trading MVP</text>
+    <rect x="687" y="301" width="156" height="22" rx="11" fill="#EFE0C4" stroke="#C8AB81" stroke-width="1"/>
+    <text x="765" y="316" font-size="11.5" font-weight="600" fill="#5C3D2E">500 verified traders</text>
+
+    <!-- Island 5: 4 UI / vibe-coded in prod / Claude Code · 2 wks -->
+    <text x="975" y="202" font-size="32" font-weight="800" letter-spacing="-0.6" fill="#B91C1C">4 UI</text>
+    <text x="975" y="224" font-size="15" font-weight="700" fill="#4A2D29">vibe-coded in prod</text>
+    <rect x="901" y="233" width="148" height="22" rx="11" fill="#EFE0C4" stroke="#C8AB81" stroke-width="1"/>
+    <text x="975" y="248" font-size="11.5" font-weight="600" fill="#5C3D2E">Claude Code · 2 wks</text>
   </g>
 </svg>

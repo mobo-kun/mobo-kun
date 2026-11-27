@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.svg" width="100%" alt="Hey, I'm Mobo. Product Designer who vibe-codes. Behdad Morsalpoor, İzmir, Türkiye." /></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="Hey, I'm Mobo. Product Designer who vibe-codes. Behdad Morsalpoor." /></p>
 
 <p align="center">
 <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=18&pause=1400&color=2F81F7&center=true&vCenter=true&width=560&lines=Captain+of+a+very+small+crew+%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F;Will+design+for+meat+%F0%9F%8D%96;Laughs+at+error+messages;Next+stop%3A+the+Grand+Line" alt="Captain of a very small crew · Will design for meat · Laughs at error messages · Next stop: the Grand Line" /></a>
@@ -61,7 +61,7 @@
 
 ## <img src="assets/op/meat.webp" width="28" alt="" /> Treasure so far
 
-<p align="center"><img src="assets/treasure-map.svg" width="100%" alt="Treasure map of results: login success rose from 48% to 58% after 3 research cycles; 138K sign-ups in 24 hours with 80% of trades going through at peak load; 4 micro-interactions coded and shipped by me with Claude Code in 2 weeks; plus 25% Direct Debit adoption for 18K vendors at Cafe Bazaar; bounce rate cut from 50% to 30% by reworking the information architecture." /></p>
+<p align="center"><img src="assets/treasure-map.svg" width="100%" alt="Treasure map of verified milestones: 45→65% Web KYC activation (+12K/mo · 5m→1:46); 4.4× buy conversions (PostHog A/B · #1.1 SEO); 138K sign-ups in 24h (80% trades at peak); 10K+ Copy Trading MVP (500 verified traders); 4 UI vibe-coded in prod (Claude Code · 2 wks); next: yours?" /></p>
 
 <p align="center"><sub>Full logbook on <a href="https://behdad.studio">behdad.studio</a></sub></p>
 
